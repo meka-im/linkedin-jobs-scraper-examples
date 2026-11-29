@@ -2,6 +2,21 @@
   <title id="flow-title">How new jobs reach your sheet</title>
   <desc id="flow-desc">Workflow diagram: a daily schedule starts MEKA, reads saved job IDs from the Jobs sheet, skips duplicates, and appends only unseen jobs while keeping existing rows unchanged.</desc>
   <defs>
+    <linearGradient id="meka-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#1A6EFF"/>
+          <stop offset="1" stop-color="#004CE0"/>
+        </linearGradient>
+    <g id="meka-mask" fill="#FFFFFF" transform="translate(32 33.40) scale(0.985) translate(-32 -32)">
+        <path d="M 9.922 13.576 A 1.858 1.858 0 0 1 11.752 11.400 L 23.920 11.400 A 1.148 1.148 0 0 1 24.329 11.476 L 30.114 13.685 A 1.148 1.148 0 0 1 30.852 14.757 L 30.852 29.956 A 0.710 0.710 0 0 1 29.979 30.646 L 12.902 26.614 A 1.148 1.148 0 0 1 12.034 25.694 Z"/>
+        <path fill-opacity="0.86" d="M 54.078 13.576 A 1.858 1.858 0 0 0 52.248 11.400 L 40.080 11.400 A 1.148 1.148 0 0 0 39.671 11.476 L 33.886 13.685 A 1.148 1.148 0 0 0 33.148 14.757 L 33.148 29.956 A 0.710 0.710 0 0 0 34.021 30.646 L 51.098 26.614 A 1.148 1.148 0 0 0 51.966 25.694 Z"/>
+        <path fill-opacity="0.86" d="M 13.047 31.358 A 1.148 1.148 0 0 1 14.805 30.194 L 19.143 33.032 A 0.710 0.710 0 0 0 19.532 33.148 L 30.142 33.148 A 0.710 0.710 0 0 1 30.852 33.858 L 30.852 50.742 A 1.858 1.858 0 0 1 27.985 52.302 L 16.011 44.546 A 1.858 1.858 0 0 1 15.192 43.315 Z"/>
+        <path d="M 50.953 31.358 A 1.148 1.148 0 0 0 49.195 30.194 L 44.857 33.032 A 0.710 0.710 0 0 1 44.468 33.148 L 33.858 33.148 A 0.710 0.710 0 0 0 33.148 33.858 L 33.148 50.742 A 1.858 1.858 0 0 0 36.015 52.302 L 47.989 44.546 A 1.858 1.858 0 0 0 48.808 43.315 Z"/>
+      </g>
+    <symbol id="meka-mark" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15.11" fill="url(#meka-bg)"/>
+      <use href="#meka-mask"/>
+    </symbol>
+
     <linearGradient id="flow-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f6f9ff"/>
       <stop offset="1" stop-color="#ffffff"/>
@@ -18,17 +33,13 @@
   <rect x="1" y="1" width="1198" height="408" rx="27" fill="none" stroke="#dfe8f4" stroke-width="2"/>
 
   <g aria-hidden="true">
-    <rect x="50" y="34" width="36" height="36" rx="9" fill="#075cf5"/>
-    <rect x="57" y="41" width="9" height="9" rx="2" fill="#ffffff"/>
-    <rect x="70" y="41" width="9" height="9" rx="2" fill="#ffffff" opacity="0.68"/>
-    <rect x="57" y="54" width="9" height="9" rx="2" fill="#ffffff" opacity="0.68"/>
-    <rect x="70" y="54" width="9" height="9" rx="2" fill="#ffffff"/>
+    <use href="#meka-mark" x="50" y="34" width="36" height="36"/>
     <text x="96" y="52" fill="#061b37" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">MEKA</text>
     <text x="96" y="67" fill="#71859b" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" letter-spacing="0.5">Jobs to Sheets</text>
   </g>
 
   <rect x="990" y="36" width="160" height="32" rx="16" fill="#ffffff" stroke="#dbe7f5"/>
-  <circle cx="1006" cy="52" r="3.5" fill="#075cf5"/>
+  <circle cx="1006" cy="52" r="3.5" fill="#005BFF"/>
   <text x="1017" y="56.5" fill="#45627f" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.35">Workflow overview</text>
 
   <text x="50" y="106" fill="#061b37" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.35">How new jobs reach your sheet</text>
@@ -41,7 +52,7 @@
 
   <g filter="url(#card-shadow)">
     <rect x="50" y="143" width="188" height="191" rx="20" fill="#ffffff" stroke="#dbe7f5"/>
-    <rect x="278" y="143" width="188" height="191" rx="20" fill="#075cf5"/>
+    <rect x="278" y="143" width="188" height="191" rx="20" fill="#005BFF"/>
     <rect x="506" y="143" width="188" height="191" rx="20" fill="#ffffff" stroke="#dbe7f5"/>
     <rect x="734" y="143" width="188" height="191" rx="20" fill="#ffffff" stroke="#dbe7f5"/>
     <rect x="962" y="143" width="188" height="191" rx="20" fill="#ffffff" stroke="#dbe7f5"/>
@@ -49,8 +60,8 @@
 
   <g>
     <rect x="68" y="160" width="32" height="32" rx="9" fill="#edf5ff"/>
-    <circle cx="84" cy="176" r="8.5" fill="none" stroke="#075cf5" stroke-width="2"/>
-    <path d="M84 170.5V176L88 178.5" fill="none" stroke="#075cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="84" cy="176" r="8.5" fill="none" stroke="#005BFF" stroke-width="2"/>
+    <path d="M84 170.5V176L88 178.5" fill="none" stroke="#005BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="220" y="179" text-anchor="end" fill="#8a9aab" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">01</text>
     <text x="68" y="233" fill="#061b37" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Schedule</text>
     <text x="68" y="258" fill="#536b84" font-family="Arial, Helvetica, sans-serif" font-size="13.5">Every day at</text>
@@ -59,12 +70,7 @@
 
   <g>
     <rect x="296" y="160" width="32" height="32" rx="9" fill="#ffffff" opacity="0.14"/>
-    <g transform="translate(-1.5 0)">
-      <rect x="306" y="167" width="6" height="6" rx="1.5" fill="#ffffff"/>
-      <rect x="315" y="167" width="6" height="6" rx="1.5" fill="#ffffff" opacity="0.68"/>
-      <rect x="306" y="176" width="6" height="6" rx="1.5" fill="#ffffff" opacity="0.68"/>
-      <rect x="315" y="176" width="6" height="6" rx="1.5" fill="#ffffff"/>
-    </g>
+    <use href="#meka-mask" transform="translate(299 163) scale(0.40625)"/>
     <text x="448" y="179" text-anchor="end" fill="#ffffff" opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">02</text>
     <text x="296" y="233" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Run MEKA</text>
     <text x="296" y="258" fill="#ffffff" opacity="0.82" font-family="Arial, Helvetica, sans-serif" font-size="13.5">Search with MEKA</text>
@@ -74,8 +80,8 @@
   <g>
     <rect x="524" y="160" width="32" height="32" rx="9" fill="#edf5ff"/>
     <g transform="translate(-1.5 0)">
-      <path d="M534 167H544L549 172V185H534Z" fill="none" stroke="#075cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M544 167V172H549M538 175H545M538 179H545M541.5 175V181" fill="none" stroke="#075cf5" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M534 167H544L549 172V185H534Z" fill="none" stroke="#005BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M544 167V172H549M538 175H545M538 179H545M541.5 175V181" fill="none" stroke="#005BFF" stroke-width="1.8" stroke-linecap="round"/>
     </g>
     <text x="676" y="179" text-anchor="end" fill="#8a9aab" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">03</text>
     <text x="524" y="233" fill="#061b37" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Read sheet</text>
@@ -86,8 +92,8 @@
   <g>
     <rect x="752" y="160" width="32" height="32" rx="9" fill="#edf5ff"/>
     <g transform="translate(-3 0)">
-      <path d="M760 168H767L772 176M760 184H767L772 176" fill="none" stroke="#075cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="771" y="172" width="11" height="8" rx="4" fill="#075cf5"/>
+      <path d="M760 168H767L772 176M760 184H767L772 176" fill="none" stroke="#005BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="771" y="172" width="11" height="8" rx="4" fill="#005BFF"/>
     </g>
     <text x="904" y="179" text-anchor="end" fill="#8a9aab" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">04</text>
     <text x="752" y="233" fill="#061b37" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Skip duplicates</text>
@@ -98,9 +104,9 @@
   <g>
     <rect x="980" y="160" width="32" height="32" rx="9" fill="#edf5ff"/>
     <g transform="translate(-1.25 0)">
-      <path d="M988 167H997L1002 172V184H988Z" fill="none" stroke="#075cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M997 167V172H1002M992 175H997" fill="none" stroke="#075cf5" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="1001" cy="182" r="5.5" fill="#075cf5"/>
+      <path d="M988 167H997L1002 172V184H988Z" fill="none" stroke="#005BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M997 167V172H1002M992 175H997" fill="none" stroke="#005BFF" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="1001" cy="182" r="5.5" fill="#005BFF"/>
       <path d="M1001 179.5V184.5M998.5 182H1003.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
     </g>
     <text x="1132" y="179" text-anchor="end" fill="#8a9aab" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">05</text>
@@ -111,7 +117,7 @@
 
   <path d="M50 351H1150" stroke="#e3ebf5" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"/>
   <circle cx="58" cy="373" r="8" fill="#edf5ff"/>
-  <path d="M54.5 373L57 375.5L62 369.5" fill="none" stroke="#075cf5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54.5 373L57 375.5L62 369.5" fill="none" stroke="#005BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="74" y="377" fill="#45627f" font-family="Arial, Helvetica, sans-serif" font-size="13">Only new jobs. Existing rows stay unchanged.</text>
   <text x="1150" y="377" text-anchor="end" fill="#7890a7" font-family="Arial, Helvetica, sans-serif" font-size="11.5">One workflow · One sheet</text>
 </svg>

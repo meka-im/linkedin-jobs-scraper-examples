@@ -290,6 +290,16 @@ Each selected command writes Dataset items to `jobs.json`. Change [examples/inpu
 - [Repository tests](tests/): offline mocks for the API examples and embedded n8n Code nodes.
 
 <p align="center">
+  <a href="https://meka.im/brand">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://meka.im/brand/meka-lockup-dark.svg?v=c3c">
+      <source media="(prefers-color-scheme: light)" srcset="https://meka.im/brand/meka-lockup-light.svg?v=c3c">
+      <img src="https://meka.im/brand/meka-lockup-light.svg?v=c3c" alt="MEKA brand guidelines" width="128">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   Built by <a href="https://meka.im/tools/linkedin-jobs">MEKA</a> &middot;
   <a href="https://github.com/meka-im/linkedin-jobs-scraper-examples">Official repository</a> &middot;
   <a href="https://github.com/meka-im/linkedin-jobs-scraper-examples/issues">Issues</a> &middot;
